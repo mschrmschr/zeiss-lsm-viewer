@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
+.idea/
+
+# Exports and picks that may be saved next to the code by mistake
+*.mp4
+*.csv
