@@ -9,6 +9,8 @@ ZEN**, and figure / montage export. Raw data are never changed.
 Developed on `.lsm` and `.czi` files of a Zeiss LSM confocal saved by ZEN, with 405 / 488 / 561 / 633 nm lasers. Files of
 other ZEN versions or systems may carry other metadata entries.
 
+![The viewer with a DAPI channel](docs/images/screenshot_dapi.png)
+
 ## Install
 
 Download the ZIP (green **Code** button) or `git clone https://github.com/mschrmschr/zeiss-lsm-viewer.git`, then in the
