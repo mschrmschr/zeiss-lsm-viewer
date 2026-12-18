@@ -13,6 +13,20 @@ other ZEN versions or systems may carry other metadata entries.
 
 ## Install
 
+### Windows program (no Python needed)
+
+1. Open the [latest release](https://github.com/mschrmschr/zeiss-lsm-viewer/releases/latest) and, under **Assets**,
+   download `zeiss-lsm-viewer-windows-<version>.zip` (about 90 MB; not "Source code").
+2. Right-click the zip → **Extract All...**, e.g. into `%USERPROFILE%\Programs\`. Do not start it from inside the zip.
+3. In the extracted folder `zeiss-lsm-viewer`, double-click **`zeiss-lsm-viewer.exe`** (first start 10-20 s).
+4. If Windows shows "Windows protected your PC": **More info** → **Run anyway** (the program is not signed with a paid
+   certificate).
+
+Shortcut: right-click the `.exe` → **Send to** → **Desktop (create shortcut)**. Update: delete the folder, extract the
+new zip. Nothing is installed; keep all files in the folder together.
+
+### With Python (any system)
+
 Download the ZIP (green **Code** button) or `git clone https://github.com/mschrmschr/zeiss-lsm-viewer.git`, then in the
 Anaconda Prompt, in that folder:
 
@@ -24,7 +38,8 @@ Step by step, updating and removing: [install guide](docs/INSTALL.md).
 
 ## Start
 
-- **Windows:** double-click `start_viewer.bat`, or drag a zip or a data folder onto it.
+- **Windows program:** double-click `zeiss-lsm-viewer.exe`, or drag a zip or a data folder onto it.
+- **Windows with Python:** double-click `start_viewer.bat`, or drag a zip or a data folder onto it.
 - **Any system:** `python stack_browser.py ["<zip or folder>"]`
 
 Then pick an image folder from the list (a zip, a folder of zips, or a folder of image folders).
